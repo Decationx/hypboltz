@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hypboltz"
+version = "0.1.0"
+description = "Differentiable Boltzmann sampling on hyperbolic spaces with closed-form partition functions"
+readme = "README.md"
+license = {text = "GPL-3.0-only OR Commercial"}
+authors = [
+    {name = "关志田 (Decationx)", email = "3417457267@qq.com"},
+]
+requires-python = ">=3.9"
+dependencies = [
+    "torch>=1.10",
+    "numpy>=1.20",
+    "scipy>=1.7",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "geoopt>=0.5"]
+examples = ["geoopt>=0.5", "torchvision"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
